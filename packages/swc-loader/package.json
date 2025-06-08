@@ -16,8 +16,8 @@
         "webpack": "^5.104.1"
     },
     "peerDependencies": {
-        "@swc/core": "^1.2.147",
-        "webpack": ">=2"
+        "@swc/core": "^1.11.31",
+        "webpack": ">=5"
     },
     "dependencies": {
         "@swc/counter": "workspace:^"
