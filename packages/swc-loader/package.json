@@ -12,7 +12,7 @@
     "license": "MIT",
     "private": false,
     "devDependencies": {
-        "@swc/core": "^1.6.4",
+        "@swc/core": "^1.11.31",
         "webpack": "^5.104.1"
     },
     "peerDependencies": {
